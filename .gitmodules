@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/Varunesh07/KidSure-Backend.git
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/Varunesh07/kidsurefrontend.git
